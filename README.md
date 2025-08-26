@@ -1,6 +1,6 @@
 # USCIS API Client
 
-A functional OCaml REST client for the USCIS API using monadic patterns inspired by Cats in Scala.
+Functional OCaml REST client for the USCIS API, inspired by monadic patterns from Scala's Cats.
 
 ## Features
 
