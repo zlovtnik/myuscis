@@ -1,0 +1,5 @@
+(library
+ (public_name myuscis)
+ (name myuscis)
+ (libraries lwt lwt.syntax cohttp-lwt-unix yojson uri)
+ (preprocess (pps lwt_ppx ppx_deriving.show ppx_deriving_yojson)))
